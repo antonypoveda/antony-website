@@ -7,6 +7,84 @@ includeInBreadcrumbs: false
 Links to useful or cool things, most from my [weeknotes](/weeknotes).
 
 [[toc]]
+## November 2026
+
+[Inside our AI and Data accelerator: what we are learning from test and learn work in Barnsley - Ashna Devaprasad and Clare Holden](https://testlearnandgrow.blog.gov.uk/2026/11/06/inside-our-ai-and-data-accelerator-what-we-are-learning-from-test-and-learn-work-in-barnsley/)
+
+[How does content design fit into the wider process of designing a service? - Ray Newman](https://www.linkedin.com/pulse/how-does-content-design-fit-wider-process-designing-service-newman-eqi4e/)
+
+[Service design needs to change - Andy Parker](https://theuxcoach.substack.com/p/service-design-needs-to-change)
+
+[Does AI speed up development? Using the GDS Service Standard as a testing ground - Giuseppe Sollazzo](https://puntofisso.net/blog/posts/ai-gds-service-standard/)
+
+[Patient data should be designed for patients too - Steve Messer](https://boringmagi.cc/2026/10/30/test-results-need-a-patient-view/)
+
+[Engineering quality into digital services - Mibin Boban and Pam Crosby](https://technology.blog.gov.uk/2026/10/12/engineering-quality-into-digital-services/)
+
+[Benchmarking - James Bridle](https://emergencemagazine.org/essay/benchmarking/)
+
+[Following the golden threads through lung cancer screening - Simon Whatley](https://design-history.prevention-services.nhs.uk/lung-health-check/2026/11/following-the-golden-threads/)
+
+[When services fail, we see what they are made of - Lou Downe](https://good.services/writing/when-services-fail-we-see-what-they-are-made-of)
+
+[Oral histroy of The Legend of Zelda: Ocarina of Time - Nintendo](https://www.nintendo.com/en-gb/Iwata-Asks/Iwata-Asks-The-Legend-of-Zelda-Ocarina-of-Time-3D/Vol-1-Sound/1-The-Ever-Changing-Music-of-Hyrule-Field/1-The-Ever-Changing-Music-of-Hyrule-Field-231234.html)
+
+[Who gets to become a designer? - Andy Parker](https://theuxcoach.substack.com/p/who-gets-to-become-a-designer)
+
+[A loop is a loop is a loop - Erika Hall](https://buttondown.com/muledesign/archive/a-loop-is-a-loop-is-a-loop/)
+
+[Don’t follow me, follow our roadmaps - Joshua Hunt](https://medium.com/@jdhunt/dont-follow-me-follow-our-roadmaps-890bdf0fcc51)
+
+[Launching HPV self-testing private beta - Emma Parry and Teodora Preda](https://design-history.prevention-services.nhs.uk/hpv-self-testing/2026/11/go-live/)
+
+[Know the Score - 99% Invisible](https://99percentinvisible.org/episode/692-know-the-score/)
+
+
+
+## October 2026
+
+[Design principles for Neighbourhood Health Centers - Anjali Moorthy](https://www.linkedin.com/pulse/design-principles-neighbourhood-health-centers-anjali-moorthy-925ne/)
+
+[Designing fast and slow - Andy Budd](https://andybudd.com/archives/2026/07/designing-fast-and-slow)
+
+[Lift this curse (from your communication) - Erika Hall](https://www.muledesign.com/blog/curse-of-knowledge)
+
+[Monthnote: September 2026 (how we plan) - James Higgott](https://medium.com/web-of-weeknotes/monthnote-september-2026-8b01966729ce?source=rss-3da1ca860999------2)
+
+[You didn't do it right - Jason Cohen](https://longform.asmartbear.com/you-didnt-do-it-right/)
+
+[The Beetroots - Steve Messer](https://visitmy.website/2026/07/17/the-beetroots/)
+
+
+[The end to governing in prose - Tom Loosemore](https://loosemore.com/2026/10/14/the-end-to-governing-in-prose/)
+
+[How the internet killed the paragraph - Colin Gorrie](https://www.deadlanguagesociety.com/p/how-the-internet-killed-the-paragraph)
+
+[You need to start before product - Scott Colfer](https://productinservice.substack.com/p/you-need-to-start-before-product)
+
+[Short-term thinking does not fix long-term problems - Lou Downe](https://good.services/writing/short-term-thinking-does-not-fix-long-term-problems)
+
+[The purpose of a content audit is... what? - Ray Newman](https://www.linkedin.com/pulse/purpose-content-audit-what-ray-newman-jnype)
+
+[Getting all NHS appointments into the App: where we got to - Simon Morgan-Wilson](https://www.officeofwilson.com/getting-all-nhs-appointments-into-the-app-where-we-got-to/)
+
+[Want to automate your work? Start with a data spring clean - Mia Hatton](https://digitaltrade.blog.gov.uk/2026/10/20/want-to-automate-your-work-start-with-a-data-spring-clean/)
+
+[National products, local reality - Rochelle Gold](https://rochellelgold.medium.com/national-products-local-reality-d89a7fd1d661)
+
+[Test, Learn and Grow Playbook: using evidence to scope test ideas (phase 2)](https://www.gov.uk/guidance/test-learn-and-grow-playbook/using-evidence-to-scope-test-ideas-phase-2)
+
+[The people holding up the internet - Sheet.Works](https://sheets.works/data-viz/holding-up-the-internet)
+
+[Designing with strengths, not deficits  - Vedika Lall and Jessica Kyriacou](https://mojdigital.blog.gov.uk/2026/10/22/designing-with-strengths-not-deficits/)
+
+[Design owns coherence - Peter Merholz](https://www.petermerholz.com/newsletter/newsletter-design-owns-coherence/)
+
+[Design for how people read - Rich Prowse](https://contentdesign.london/blog/design-for-how-people-read)
+
+[The Real-Life Willy Wonka Who Built Tony Hawk a Secret Desert Train - Slate Podcasts](https://slate.com/podcasts/death-sex-money/2025/07/a-real-life-willy-wonka-who-creates-transformative-experiences)
+
+
 ## September 2026
 
 [Stuck? Diagrams Help. - Abby Covert](https://abbycovert.com/product/stuck-diagrams-help/)

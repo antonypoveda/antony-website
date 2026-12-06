@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "weeknotes/06-12-2026.md",
+                "file": "links.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "06-12-2026"
+              "title": "links"
             }
           }
         ],
@@ -244,8 +244,8 @@
   },
   "active": "b40370ebb0a018ea",
   "lastOpenFiles": [
-    "weeknotes/22-11-2026.md",
     "weeknotes/06-12-2026.md",
+    "weeknotes/22-11-2026.md",
     "weeknotes/16-11-2026.md",
     "weeknotes/11-11-2026.md",
     "links.md",
