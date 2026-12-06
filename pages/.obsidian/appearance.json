@@ -1,5 +1,6 @@
 {
   "accentColor": "#49f866",
   "interfaceFontFamily": "Inter,Andale Mono",
-  "textFontFamily": "Courier New,Courier,Inter"
+  "textFontFamily": "Courier New,Courier,Inter",
+  "showRibbon": true
 }
