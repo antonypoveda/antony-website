@@ -40,7 +40,7 @@ Links to useful or cool things, most from my [weeknotes](/weeknotes).
 [Know the Score - 99% Invisible](https://99percentinvisible.org/episode/692-know-the-score/)
 
 
-
+***
 ## October 2026
 
 [Design principles for Neighbourhood Health Centers - Anjali Moorthy](https://www.linkedin.com/pulse/design-principles-neighbourhood-health-centers-anjali-moorthy-925ne/)
@@ -84,7 +84,7 @@ Links to useful or cool things, most from my [weeknotes](/weeknotes).
 
 [The Real-Life Willy Wonka Who Built Tony Hawk a Secret Desert Train - Slate Podcasts](https://slate.com/podcasts/death-sex-money/2025/07/a-real-life-willy-wonka-who-creates-transformative-experiences)
 
-
+***
 ## September 2026
 
 [Stuck? Diagrams Help. - Abby Covert](https://abbycovert.com/product/stuck-diagrams-help/)
